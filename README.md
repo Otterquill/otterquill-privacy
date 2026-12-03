@@ -8,7 +8,7 @@ It is public because a privacy policy has to be readable by the people it applie
 by the platform reviewers who ask for it. There is no code, no data, and nothing else in
 here.
 
-- Live page: <https://otterquill.github.io/Otterquill-Privacy/>
+- Live page: <https://otterquill.github.io/otterquill-privacy/>
 - Source: `index.html`, a single self-contained file with no scripts, no build step and no
   external assets, so it cannot partially fail to load.
 
