@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otterquill Studio — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Otterquill Studio, a single-user Pinterest publishing tool operated by Otterquill.">
+<style>
+  :root { color-scheme: light; --ink:#14161a; --muted:#5b6470; --rule:#e3e6ea; --accent:#0b6e4f; }
+  * { box-sizing: border-box; }
+  body {
+    margin:0; background:#ffffff; color:var(--ink);
+    font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap { max-width:44rem; margin:0 auto; padding:56px 20px 96px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:20px; margin-bottom:8px; }
+  .brand { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 10px; }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 12px; letter-spacing:-0.01em; }
+  .meta { font-size:14px; color:var(--muted); margin:0; }
+  .meta a { color:var(--muted); }
+  h2 { font-size:18px; margin:38px 0 8px; letter-spacing:-0.005em; }
+  p, li { margin:10px 0; }
+  ul { padding-left:22px; }
+  .note { background:#f6f7f8; border-left:3px solid var(--accent); padding:14px 16px; font-size:15.5px; margin:26px 0; }
+  .ph { background:#fff3cd; padding:0 4px; border-radius:2px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:15px; }
+  table { border-collapse:collapse; width:100%; font-size:15.5px; margin:14px 0; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--rule); vertical-align:top; }
+  th { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14.5px; background:#f2f3f5; padding:1px 5px; border-radius:3px; }
+  footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--rule); font-size:14px; color:var(--muted); }
+  @media print { .wrap { padding:0; max-width:none; } body { font-size:11.5pt; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="brand">Otterquill</p>
+  <h1>Otterquill Studio — Privacy Policy</h1>
+  <p class="meta">Effective 3 December 2026 · Applies to the <strong>Otterquill Studio</strong> application and this policy page.<br>
+  Operator: Otterquill · Shop: <a href="https://www.etsy.com/shop/Otterquill">etsy.com/shop/Otterquill</a></p>
+</header>
+
+<p>This policy explains what Otterquill Studio accesses when it connects to a Pinterest account, what it stores, and what it never touches. It is written to be read by a person, not to cover every contingency.</p>
+
+<h2>1. What the application is</h2>
+<p>Otterquill Studio is a private, single-user publishing tool written and operated by the owner of the Otterquill shop to manage the shop's own colouring-book and printable listings. It is not a public service. It has no user accounts, no website sign-in, no hosted dashboard, and no other users. The only person who ever authenticates it is the shop owner, using their own Pinterest business account.</p>
+
+<h2>2. What it does with Pinterest</h2>
+<p>The tool asks Pinterest for the following permissions, and no others:</p>
+<table>
+  <tr><th>Scope</th><th>Why it is requested</th></tr>
+  <tr><td><code>boards:read</code></td><td>List the operator's own boards so a destination can be chosen.</td></tr>
+  <tr><td><code>boards:write</code></td><td>Create or update a board on the operator's own account.</td></tr>
+  <tr><td><code>pins:read</code></td><td>Read the operator's own pins and their performance metrics.</td></tr>
+  <tr><td><code>pins:write</code></td><td>Publish a new image pin of the operator's own product artwork.</td></tr>
+</table>
+<p>Every action the tool takes is on the operator's own account and concerns content the operator owns. It does not read, write, or interact with any other Pinterest user's account, boards, or pins; it does not follow users, send messages, comment, or perform any action in another account.</p>
+
+<h2>3. What is stored, and where</h2>
+<ul>
+  <li><strong>Pinterest OAuth tokens</strong> (access and refresh) are written to a configuration file in the operator's own user profile on their own computer. They are never sent to any third party, never posted to a website, and never committed to a source-code repository.</li>
+  <li><strong>Publishing details</strong> — the image file, its title and description, and the destination listing URL — are prepared locally and transmitted only to Pinterest's official API endpoints.</li>
+  <li><strong>The operator's own Etsy shop data</strong> (their listings, shop record, and sales receipts) is read through Etsy's official API and stored in the same local configuration on the operator's machine, for the same reason: to describe the operator's own products accurately in a pin.</li>
+</ul>
+<p>No database is hosted anywhere. No analytics service, advertising network, or third-party tracking tool is embedded in the application.</p>
+
+<h2>4. What the application never collects</h2>
+<ul>
+  <li>Pinterest passwords or login credentials. Authentication happens exclusively on Pinterest's own authorization page; the application never sees a password and never reads Pinterest session cookies.</li>
+  <li>Personal data of any third party, including other Pinterest users, Etsy buyers, and order recipients.</li>
+  <li>Payment card details. The tool makes no purchases and does not access payment instruments.</li>
+  <li>Browsing history, device identifiers, location, contacts, or anything read from a browser.</li>
+</ul>
+
+<h2>5. Third-party services involved</h2>
+<p>The application communicates with exactly two APIs — Pinterest's official Open API v5 and Etsy's Open API v3 — each under its own terms and privacy policy, both of which process the requests the tool makes on the operator's behalf. This policy page itself is hosted on GitHub Pages; GitHub may record standard server request metadata for that page in accordance with GitHub's privacy practices. No other service is called.</p>
+
+<h2>6. Retention, revocation, and deletion</h2>
+<p>Pinterest access continues only as long as the stored token remains valid and unrevoked. To end it, revoke the application at <strong>Pinterest → Settings → Accounts access → Connected apps</strong>, and delete the local configuration directory in the operator's user profile. Pinterest retains the published pins under the operator's own account, where the operator can delete them at any time in the normal Pinterest interface. Nothing is retained by any service operated by Otterquill, because Otterquill operates no hosted service.</p>
+
+<h2>7. Security</h2>
+<p>Tokens are held in a single local file with restricted file-system permissions, outside any project or shared folder. The operator's own computer is the trust boundary for this application; there is no server to breach and no data in transit beyond the authenticated API calls described above.</p>
+
+<h2>8. Children</h2>
+<p>Otterquill Studio is a private business tool for its owner. It is not directed at children and collects no data from children.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If the application later requests additional Pinterest scopes or handles a different kind of data, this page will be updated and its effective date changed before those scopes are requested. Continued use of the application after an update constitutes acceptance of it.</p>
+
+<h2>10. Contact</h2>
+<p>Questions about this policy, or any request concerning data it describes, go to: <span class="ph">[ADD CONTACT EMAIL]</span></p>
+
+<div class="note">
+  <strong>Scope of this document.</strong> This is a plain factual description of what a small internal tool does, provided by its operator for app review and for anyone who reaches this page. It is not legal advice and has not been reviewed by a lawyer. Otterquill is a US-based seller; no governing-law or certification claims are made here deliberately, because the tool hosts no service and holds no regulated data.
+</div>
+
+<footer>
+  Otterquill Studio · Privacy Policy · Published by Otterquill, operator of <a href="https://www.etsy.com/shop/Otterquill">etsy.com/shop/Otterquill</a>.
+</footer>
+
+</div>
+</body>
+</html>
